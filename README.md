@@ -18,3 +18,7 @@ You need a JDK (8 or newer).
 javac -d out src/calculator/Calculator.java
 java -cp out calculator.Calculator
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
